@@ -39,6 +39,16 @@ Python generates the raw data, PostgreSQL loads and cleans it, SQL builds the su
 
 The code is private. I'm happy to share my screen and walk you through it in an interview.
 
+## More about me
+I have a bachelor's degree in AI and robotics from Houston City College (December 2026, 4.0 GPA) and my CompTIA Security+ (2025). I've been on computers since I was a little kid.
+
+More of my work:
+- **[Zero Trust IAM Lab](https://github.com/BrytBit/zero-trust-iam-lab)**, a complete identity system on one Ubuntu machine. It passes all 43 of its live checks, and it found the one laptop behind an attack that used other people's names.
+- **Course Modality Analyzer**, my final degree project in Python and SQLite. It shows which of a college's 457 degrees and certificates a student can finish online each term. It read all 5,110 course requirements in the real catalog with no mismatches, and when it can't tell, it says so and asks a person.
+- **A scheduling app I built on contract in 2026.** Staff used to pull data by hand before every meeting. The scheduler who uses my app says it saves her six hours a day.
+
+If you're hiring, I'd love to talk: [linkedin.com/in/brytonmcclintock](https://www.linkedin.com/in/brytonmcclintock)
+
 ## Definitions
 - **First pass yield:** units that passed every station on the first attempt ÷ units built
 - **Availability:** run minutes ÷ planned minutes
